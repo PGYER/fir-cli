@@ -87,7 +87,7 @@ https://open.feishu.cn/open-apis/bot/hook/xxxxxxxxxxxxxxxxxxx
 
 ### 如何配合 jenkins 使用?
 
-参见 blog [http://blog.betaqr.com/use-fir-cli-in-jenkins/](http://blog.betaqr.com/use-fir-cli-in-jenkins/)
+参见 blog [http://blog.betaqr.com.cn/use-fir-cli-in-jenkins/](http://blog.betaqr.com.cn/use-fir-cli-in-jenkins/)
 
 这里有个快速检查脚本, 可以在 jenkins 中新建一个 脚本, 进行检查
 
